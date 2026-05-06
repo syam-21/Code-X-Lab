@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code-X Lab – Professional Coding & Project Support</title>
+  <meta name="description" content="Code-X Lab offers professional coding help, academic project support, and web development services." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="logo">
+        <span class="logo-icon">⟨/⟩</span>
+        <span class="logo-text">Code-X <span class="accent">Lab</span></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"    class="nav-link" data-key="nav_home">Home</a></li>
+        <li><a href="#services" class="nav-link" data-key="nav_services">Services</a></li>
+        <li><a href="#portfolio" class="nav-link" data-key="nav_portfolio">Portfolio</a></li>
+        <li><a href="#contact"  class="nav-link" data-key="nav_contact">Contact</a></li>
+      </ul>
+
+      <!-- Right Controls -->
+      <div class="nav-controls">
+        <!-- Theme Toggle -->
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">
+          <span class="icon-dark">🌙</span>
+          <span class="icon-light">☀️</span>
+        </button>
+
+        <!-- Language Toggle -->
+        <button class="lang-btn" id="langToggle" aria-label="Toggle language">
+          <span id="langLabel">EN</span>
+        </button>
+
+        <!-- Facebook CTA -->
+        <a href="https://www.facebook.com/profile.php?id=61583942042599" target="_blank" rel="noopener" class="btn btn-primary btn-sm nav-fb-btn" data-key="nav_facebook">
+          💬 Facebook
+        </a>
+
+        <!-- Mobile Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#home"      class="nav-link" data-key="nav_home">Home</a></li>
+        <li><a href="#services"  class="nav-link" data-key="nav_services">Services</a></li>
+        <li><a href="#portfolio" class="nav-link" data-key="nav_portfolio">Portfolio</a></li>
+        <li><a href="#contact"   class="nav-link" data-key="nav_contact">Contact</a></li>
+      </ul>
+      <a href="https://www.facebook.com/profile.php?id=61583942042599" target="_blank" rel="noopener" class="btn btn-primary" data-key="nav_facebook">💬 Message on Facebook</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <!-- Decorative orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-lines"></div>
+
+    <div class="hero-content fade-in">
+      <div class="hero-badge" data-key="hero_badge">🚀 Student-Friendly • Professional • Reliable</div>
+      <h1 class="hero-title">
+        <span data-key="hero_title_1">Professional</span><br />
+        <span class="gradient-text" data-key="hero_title_2">Coding & Project</span><br />
+        <span data-key="hero_title_3">Support</span>
+      </h1>
+      <p class="hero-desc" data-key="hero_desc">
+        We help students and professionals complete coding projects, academic assignments, and custom web solutions — fast, clean, and affordable.
+      </p>
+      <div class="hero-actions">
+        <a href="https://www.facebook.com/profile.php?id=61583942042599" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-key="hero_cta">
+          💬 Message on Facebook
+        </a>
+        <a href="#services" class="btn btn-ghost btn-lg" data-key="hero_explore">
+          Explore Services ↓
+        </a>
+      </div>
+      <!-- Trust badges -->
+      <div class="trust-row">
+        <span class="trust-badge">✅ <span data-key="trust_1">10+ Projects Done</span></span>
+        <span class="trust-badge">⚡ <span data-key="trust_2">Fast Delivery</span></span>
+        <span class="trust-badge">💯 <span data-key="trust_3">Satisfaction Guaranteed</span></span>
+      </div>
+    </div>
+
+    <!-- Hero visual -->
+    <div class="hero-visual fade-in-right">
+      <div class="code-window">
+        <div class="window-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="window-title">project.js</span>
+        </div>
+        <pre class="code-snippet"><span class="c-keyword">const</span> <span class="c-var">codeXLab</span> = {
+  <span class="c-prop">mission</span>: <span class="c-str">"Help students succeed"</span>,
+  <span class="c-prop">services</span>: [
+    <span class="c-str">"Web Development"</span>,
+    <span class="c-str">"Academic Projects"</span>,
+    <span class="c-str">"Programming Help"</span>
+  ],
+  <span class="c-prop">deliver</span>: <span class="c-keyword">async</span> () => {
+    <span class="c-keyword">await</span> <span class="c-fn">understand</span>(yourNeeds);
+    <span class="c-keyword">return</span> <span class="c-str">"✅ Done!"</span>;
+  }
+};</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid fade-in">
+        <div class="about-text">
+          <div class="section-badge" data-key="about_badge">About Us</div>
+          <h2 class="section-title" data-key="about_title">Turning Your Ideas Into Real, Working Projects</h2>
+          <p data-key="about_p1">Code-X Lab is a student-focused project support platform built to help learners, beginners, and busy students turn their ideas into fully functional projects.</p>
+          <p data-key="about_p2">We understand that not every student starts with confidence. Many struggle at the beginning stage—some don't know how to start, some understand the concept but can't implement it, and others simply get stuck in the middle of their work due to lack of guidance, time pressure, or technical difficulty.</p>
+          <p data-key="about_p3">That's where we come in.</p>
+          <p data-key="about_p4">You share your idea, requirement, or problem with us, and our experienced team carefully analyzes it and turns it into a structured, working solution. We don't just complete tasks—we help you understand better approaches, improve your concept, and deliver results that are clean, practical, and presentation-ready.</p>
+          <p data-key="about_p5">Whether it's a lab assignment, final project, web development task, or programming problem—we focus on providing a reliable and trusted solution that meets academic expectations.</p>
+          <p data-key="about_p6">Our approach is simple: We listen → We understand → We build → We deliver.</p>
+          <p data-key="about_p7">We also aim to support your learning journey by giving you better ideas, clearer direction, and the confidence to present your work effectively.</p>
+          <p data-key="about_p8">At Code-X Lab, your ideas don't stay incomplete—they become real.</p>
+          <div class="about-stats">
+            <div class="stat-card glass-card">
+              <div class="stat-num">10+</div>
+              <div class="stat-label" data-key="stat_projects">Projects Completed</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-num">100%</div>
+              <div class="stat-label" data-key="stat_satisfaction">Client Satisfaction</div>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-num">24h</div>
+              <div class="stat-label" data-key="stat_support">Support Available</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="floating-card glass-card tilt-card">
+            <div class="fc-icon">🎓</div>
+            <div class="fc-title" data-key="fc_students">Student Friendly</div>
+            <div class="fc-desc" data-key="fc_students_desc">Affordable pricing built for students on a budget.</div>
+          </div>
+          <div class="floating-card glass-card tilt-card fc-offset">
+            <div class="fc-icon">💻</div>
+            <div class="fc-title" data-key="fc_clean">Clean Code</div>
+            <div class="fc-desc" data-key="fc_clean_desc">Well-structured, readable, and documented code.</div>
+          </div>
+          <div class="floating-card glass-card tilt-card">
+            <div class="fc-icon">🚀</div>
+            <div class="fc-title" data-key="fc_fast">Fast Delivery</div>
+            <div class="fc-desc" data-key="fc_fast_desc">Deadlines are sacred. We always deliver on time.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge" data-key="services_badge">What We Offer</div>
+        <h2 class="section-title" data-key="services_title">Our Services</h2>
+        <p class="section-subtitle" data-key="services_subtitle">From simple assignments to full web applications — we handle it all.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card glass-card tilt-card fade-in">
+          <div class="service-icon">💡</div>
+          <h3 data-key="svc1_title">Programming Help</h3>
+          <p data-key="svc1_desc">Stuck on a problem? We debug, explain, and solve issues in Python, C++, Java, JavaScript, and more.</p>
+          <div class="service-tags">
+            <span>Python</span><span>C/C++</span><span>Java</span><span>JS</span>
+            <span>OS Bash</span><span>Algorithm</span><span>DSA</span><span>Compiler</span>
+          </div>
+        </div>
+
+        <div class="service-card glass-card tilt-card fade-in">
+          <div class="service-icon">📚</div>
+          <h3 data-key="svc2_title">Academic Projects</h3>
+          <p data-key="svc2_desc">CSE assignments, university projects, lab reports — delivered clean, on time, and ready to submit.</p>
+          <div class="service-tags">
+            <span>CSE</span><span>Lab Work</span><span>Reports</span>
+          </div>
+        </div>
+
+        <div class="service-card glass-card tilt-card fade-in">
+          <div class="service-icon">🌐</div>
+          <h3 data-key="svc3_title">Web Development</h3>
+          <p data-key="svc3_desc">Custom websites and web apps using modern technologies — responsive, fast, and professional.</p>
+          <div class="service-tags">
+            <span>HTML/CSS</span><span>JS</span><span>Node.js</span><span>Express</span>
+          </div>
+        </div>
+
+        <div class="service-card glass-card tilt-card fade-in">
+          <div class="service-icon">🖼️</div>
+          <h3 data-key="svc4_title">Portfolio Website</h3>
+          <p data-key="svc4_desc">Showcase your skills with a stunning personal portfolio that leaves a lasting impression on employers.</p>
+          <div class="service-tags">
+            <span>Design</span><span>Custom</span><span>Responsive</span>
+          </div>
+        </div>
+
+        <div class="service-card glass-card tilt-card fade-in">
+          <div class="service-icon">🗄️</div>
+          <h3 data-key="svc5_title">Database Design</h3>
+          <p data-key="svc5_desc">ER diagrams, SQL queries, normalization, and full database schema design for your applications.</p>
+          <div class="service-tags">
+            <span>MySQL</span><span>MongoDB</span><span>ERD</span>
+          </div>
+        </div>
+
+        <div class="service-card glass-card tilt-card fade-in">
+          <div class="service-icon">🤖</div>
+          <h3 data-key="svc6_title">Algorithm & DSA</h3>
+          <p data-key="svc6_desc">Data structures, sorting algorithms, graph problems, and competitive programming explained and solved.</p>
+          <div class="service-tags">
+            <span>DSA</span><span>OOP</span><span>CP</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-it-works section" id="how">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge" data-key="how_badge">Simple Process</div>
+        <h2 class="section-title" data-key="how_title">How It Works</h2>
+        <p class="section-subtitle" data-key="how_subtitle">Getting your project done is as easy as 1-2-3.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card fade-in">
+          <div class="step-num">01</div>
+          <div class="step-icon">💬</div>
+          <h3 data-key="step1_title">Contact via Facebook</h3>
+          <p data-key="step1_desc">Send us a message on Facebook describing your project, deadline, and requirements.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card fade-in">
+          <div class="step-num">02</div>
+          <div class="step-icon">🤝</div>
+          <h3 data-key="step2_title">Discuss Your Project</h3>
+          <p data-key="step2_desc">We'll discuss the scope, budget, and timeline. No hidden fees, full transparency.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card fade-in">
+          <div class="step-num">03</div>
+          <div class="step-icon">✅</div>
+          <h3 data-key="step3_title">Get Your Work Done</h3>
+          <p data-key="step3_desc">Receive clean, well-documented work on time — ready to submit or deploy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge" data-key="portfolio_badge">Our Work</div>
+        <h2 class="section-title" data-key="portfolio_title">Completed Projects</h2>
+        <p class="section-subtitle" data-key="portfolio_subtitle">A selection of real projects we've built for our clients.</p>
+      </div>
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card glass-card tilt-card fade-in">
+          <div class="portfolio-thumb pt-1">
+            <span class="pt-emoji">🏪</span>
+          </div>
+          <div class="portfolio-body">
+            <div class="portfolio-status">✅ <span data-key="status_completed">Completed</span></div>
+            <h3 data-key="p1_title">E-Commerce Website</h3>
+            <p data-key="p1_desc">A fully responsive online shop with product listings, cart, and checkout UI.</p>
+            <div class="portfolio-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card glass-card tilt-card fade-in">
+          <div class="portfolio-thumb pt-2">
+            <span class="pt-emoji">📊</span>
+          </div>
+          <div class="portfolio-body">
+            <div class="portfolio-status">✅ <span data-key="status_completed">Completed</span></div>
+            <h3 data-key="p2_title">Student Result System</h3>
+            <p data-key="p2_desc">PHP & MySQL-based academic result management system for a university department.</p>
+            <div class="portfolio-tech">
+              <span>PHP</span><span>MySQL</span><span>Bootstrap</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card glass-card tilt-card fade-in">
+          <div class="portfolio-thumb pt-3">
+            <span class="pt-emoji">🤖</span>
+          </div>
+          <div class="portfolio-body">
+            <div class="portfolio-status">✅ <span data-key="status_completed">Completed</span></div>
+            <h3 data-key="p3_title">Python Chatbot</h3>
+            <p data-key="p3_desc">Rule-based NLP chatbot for a university AI lab assignment with custom training data.</p>
+            <div class="portfolio-tech">
+              <span>Python</span><span>NLTK</span><span>Flask</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card glass-card tilt-card fade-in">
+          <div class="portfolio-thumb pt-4">
+            <span class="pt-emoji">📱</span>
+          </div>
+          <div class="portfolio-body">
+            <div class="portfolio-status">✅ <span data-key="status_completed">Completed</span></div>
+            <h3 data-key="p4_title">Personal Portfolio</h3>
+            <p data-key="p4_desc">Sleek, animated portfolio site for a CSE graduate with dark mode and smooth scroll.</p>
+            <div class="portfolio-tech">
+              <span>HTML</span><span>CSS</span><span>GSAP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card glass-card tilt-card fade-in">
+          <div class="portfolio-thumb pt-5">
+            <span class="pt-emoji">🔐</span>
+          </div>
+          <div class="portfolio-body">
+            <div class="portfolio-status">✅ <span data-key="status_completed">Completed</span></div>
+            <h3 data-key="p5_title">Login & Auth System</h3>
+            <p data-key="p5_desc">Secure JWT-based authentication API with role-based access control for a web app.</p>
+            <div class="portfolio-tech">
+              <span>Node.js</span><span>Express</span><span>JWT</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-card glass-card tilt-card fade-in">
+          <div class="portfolio-thumb pt-6">
+            <span class="pt-emoji">📋</span>
+          </div>
+          <div class="portfolio-body">
+            <div class="portfolio-status">✅ <span data-key="status_completed">Completed</span></div>
+            <h3 data-key="p6_title">Library Management System</h3>
+            <p data-key="p6_desc">Desktop app built with Java Swing and MySQL for managing books, members, and loans.</p>
+            <div class="portfolio-tech">
+              <span>Java</span><span>Swing</span><span>MySQL</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Ownership Portfolio Link -->
+      <div class="portfolio-actions fade-in" style="text-align: center; margin-top: 50px;">
+        <a href="https://syam-21.github.io/PortFolio/" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-key="portfolio_full_btn">
+          View Ownership Portfolio Website →
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== PAYMENT INFO ===== -->
+  <section class="payment section" id="payment">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge" data-key="payment_badge">Easy Payment</div>
+        <h2 class="section-title" data-key="payment_title">Payment Methods</h2>
+        <p class="section-subtitle" data-key="payment_subtitle">Pay conveniently using mobile banking. We'll confirm before you send.</p>
+      </div>
+      <div class="payment-grid fade-in">
+        <div class="payment-card glass-card">
+          <div class="payment-logo bkash-logo">bKash</div>
+          <div class="payment-label" data-key="payment_personal">Personal</div>
+          <div class="payment-number">01792577488</div>
+          <div class="payment-note" data-key="payment_send_money">Send Money</div>
+        </div>
+        <div class="payment-card glass-card">
+          <div class="payment-logo nagad-logo">Nagad</div>
+          <div class="payment-label" data-key="payment_personal">Personal</div>
+          <div class="payment-number">01533935545</div>
+          <div class="payment-note" data-key="payment_send_money">Send Money</div>
+        </div>
+      </div>
+      <p class="payment-disclaimer fade-in" data-key="payment_disclaimer">⚠️ Always confirm with us on Facebook before sending any payment.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section" id="contact">
+    <div class="orb orb-contact"></div>
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge" data-key="contact_badge">Get In Touch</div>
+        <h2 class="section-title" data-key="contact_title">Ready to Start?</h2>
+        <p class="section-subtitle" data-key="contact_subtitle">Choose your preferred way to reach us. We respond fast!</p>
+      </div>
+      <div class="contact-grid fade-in">
+
+        <!-- Primary: Facebook Message -->
+        <a href="https://www.messenger.com/t/842987465569593" target="_blank" rel="noopener" class="contact-card contact-primary glass-card tilt-card">
+          <div class="contact-icon">💬</div>
+          <h3 data-key="contact_fb_msg">Message on Facebook</h3>
+          <p data-key="contact_fb_msg_desc">Send a direct message. Fastest response guaranteed.</p>
+          <span class="contact-cta" data-key="contact_start">Start Chat →</span>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/8801792577488" target="_blank" rel="noopener" class="contact-card glass-card tilt-card">
+          <div class="contact-icon">📱</div>
+          <h3 data-key="contact_whatsapp">WhatsApp</h3>
+          <p data-key="contact_whatsapp_desc">Chat with us directly on WhatsApp anytime.</p>
+          <span class="contact-cta" data-key="contact_open">Open WhatsApp →</span>
+        </a>
+
+        <!-- Facebook Page -->
+        <a href="https://www.facebook.com/profile.php?id=61583942042599" target="_blank" rel="noopener" class="contact-card glass-card tilt-card">
+          <div class="contact-icon">📘</div>
+          <h3 data-key="contact_fb_page">Facebook Page</h3>
+          <p data-key="contact_fb_page_desc">Follow our page for updates, tips, and project showcases.</p>
+          <span class="contact-cta" data-key="contact_visit">Visit Page →</span>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/mdabdullah-khan/" target="_blank" rel="noopener" class="contact-card glass-card tilt-card">
+          <div class="contact-icon">💼</div>
+          <h3 data-key="contact_linkedin">LinkedIn</h3>
+          <p data-key="contact_linkedin_desc">Connect professionally and explore our work history.</p>
+          <span class="contact-cta" data-key="contact_connect">Connect →</span>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/syam-21" target="_blank" rel="noopener" class="contact-card glass-card tilt-card">
+          <div class="contact-icon">💻</div>
+          <h3 data-key="contact_github">GitHub</h3>
+          <p data-key="contact_github_desc">Explore our source code and open-source contributions.</p>
+          <span class="contact-cta" data-key="contact_visit_gh">Visit GitHub →</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span class="logo-icon">⟨/⟩</span>
+            <span class="logo-text">Code-X <span class="accent">Lab</span></span>
+          </a>
+          <p class="footer-tagline" data-key="footer_tagline">Turning ideas into code, one project at a time.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/profile.php?id=61583942042599" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+            <a href="https://wa.me/8801792577488" target="_blank" rel="noopener" aria-label="WhatsApp">📱</a>
+            <a href="https://www.linkedin.com/in/mdabdullah-khan/" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+            <a href="https://github.com/syam-21" target="_blank" rel="noopener" aria-label="GitHub">💻</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4 data-key="footer_quick">Quick Links</h4>
+          <ul>
+            <li><a href="#home"      data-key="nav_home">Home</a></li>
+            <li><a href="#services"  data-key="nav_services">Services</a></li>
+            <li><a href="#portfolio" data-key="nav_portfolio">Portfolio</a></li>
+            <li><a href="#contact"   data-key="nav_contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 data-key="footer_services">Services</h4>
+          <ul>
+            <li><span data-key="svc1_title">Programming Help</span></li>
+            <li><span data-key="svc2_title">Academic Projects</span></li>
+            <li><span data-key="svc3_title">Web Development</span></li>
+            <li><span data-key="svc4_title">Portfolio Website</span></li>
+          </ul>
+        </div>
+        <div class="footer-cta">
+          <h4 data-key="footer_cta_title">Ready to work together?</h4>
+          <p data-key="footer_cta_desc">Message us now and get started today.</p>
+          <a href="https://www.facebook.com/profile.php?id=61583942042599" target="_blank" rel="noopener" class="btn btn-primary" data-key="nav_facebook">💬 Facebook</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-key="footer_copy">© 2026 Code-X Lab. All rights reserved.</p>
+        <p data-key="footer_made">Made with ❤️ for students & developers</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
